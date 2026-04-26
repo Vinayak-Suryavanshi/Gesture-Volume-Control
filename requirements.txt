@@ -1,0 +1,5 @@
+opencv-python
+mediapipe==0.10.11
+numpy
+pycaw==20181226
+comtypes==1.1.10
